@@ -16,6 +16,8 @@ For future rule changes, run `firebase deploy --only storage --project omni-bot-
 
 ## Isolated checks
 
+The isolated suite uses Firebase JS 13 and version 6 of the rules testing library. Install both from the lockfile with `npm ci`.
+
 Use Node.js compatible with Firebase CLI and JDK 21 for the emulators. All test projects are `demo-omni-backup`; the code refuses to use live project configuration in verification builds.
 
 ```sh
